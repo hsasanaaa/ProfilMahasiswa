@@ -1,0 +1,15 @@
+*.iml
+.gradle/
+.kotlin/
+/build/
+/app/build/
+/local.properties
+/.idea/
+captures/
+.externalNativeBuild/
+.cxx/
+.DS_Store
+Thumbs.db
+*.apk
+!release/
+!release/ProfilMahasiswa-B2.apk

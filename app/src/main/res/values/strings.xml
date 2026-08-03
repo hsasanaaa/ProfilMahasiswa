@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Profil Mahasiswa</string>
+    <string name="profile_title">Profil Mahasiswa</string>
+    <string name="student_name">Nama Mahasiswa</string>
+    <string name="student_id">NIM</string>
+    <string name="study_program">Program Studi</string>
+    <string name="faculty">Fakultas</string>
+    <string name="university">Perguruan Tinggi</string>
+    <string name="semester">Semester</string>
+    <string name="email">Email</string>
+    <string name="phone">Nomor Telepon</string>
+    <string name="address">Alamat</string>
+    <string name="about_me">Tentang Saya</string>
+    <string name="academic_information">Informasi Akademik</string>
+    <string name="contact_information">Informasi Kontak</string>
+    <string name="view_profile_detail">Lihat Detail Profil</string>
+    <string name="hide_profile_detail">Sembunyikan Detail</string>
+    <string name="profile_photo_description">Foto profil mahasiswa</string>
+    <string name="assignment_identity">Pemrograman Mobile Android - Tugas B.2 Profil Mahasiswa</string>
+
+    <string name="student_name_value">Siti Komariyatul Hasanah</string>
+    <string name="student_id_value">23083000049</string>
+    <string name="study_program_value">Sistem Informasi</string>
+    <string name="faculty_value">Teknologi Informasi</string>
+    <string name="university_value">Universitas Merdeka Malang</string>
+    <string name="semester_value">6</string>
+    <string name="email_value">sitikomariyaa.h19@gmail.com</string>
+    <string name="phone_value">088230805303</string>
+    <string name="address_value">Jln Simpang Mega Mendung No 50, Kel. Pisang Candi, Kec. Sukun</string>
+    <string name="about_me_value">Suka mengerjakan tugas melewati deadline</string>
+</resources>
